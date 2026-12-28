@@ -1,5 +1,3 @@
-<img src="src/main/resources/it/italiandudes/project_real_estate/resources/image/logo/main.png" alt="Logo" width="140">
-
 # ProjectRealEstate
 L'applicazione richiede Java 21.
 NOTA: Per hostare una partita bisogna aver configurato il firewall del computer host (se attivo) con la porta TCP da usare, ed eventualmente aprire la medesima porta TCP anche sul router, se i giocatori sono fuori dalla rete locale.
