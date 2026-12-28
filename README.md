@@ -12,3 +12,5 @@ Per i test: `gradlew test`. Con `gradlew test -Dfuzz.games=<n> -Dfuzz.seed=<n>` 
 
 # Licenze di terze parti
 I font Fredoka e Jersey 25 sono distribuiti con licenza SIL Open Font License 1.1 (vedi `OFL.txt` e `Jersey25-OFL.txt` accanto ai font).
+
+QUESTA REPOSITORY E' USATA COME BACKUP PER IL DOWNLOAD DELLE RELEASE.
